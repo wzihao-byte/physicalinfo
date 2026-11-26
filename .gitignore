@@ -1,0 +1,30 @@
+# Local inputs, run records, and generated output
+/data/
+/output/
+/run_metadata/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.npz
+*.npy
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.joblib
+*.zip
+*.7z
+
+# Version reports and authored reproduction code. Admit aggregate outputs by path.
+/results/**
+!/results/**/
+!/results/**/*.md
+!/results/**/*.py
+!/results/human_recognition/mmfi_room_holdout/results.json
+!/results/physical_cycles/26/protocol.sha256
+!/results/physical_cycles/26/results.json
+!/results/physical_cycles/27/protocol.sha256
+!/results/physical_cycles/27/results.json
