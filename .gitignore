@@ -2,6 +2,8 @@
 /data/
 /output/
 /run_metadata/
+/tmp/
+/$buildDir/
 __pycache__/
 *.py[cod]
 .venv/
